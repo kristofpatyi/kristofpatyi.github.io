@@ -35,6 +35,17 @@ a{color:var(--navy);text-underline-offset:3px}
 .job b{font-weight:600}
 .job span.where{color:var(--mute);font-size:14px;display:block}
 .job .date{color:var(--mute);font-size:14px;white-space:nowrap}
+details.job{display:block;padding:0;border-bottom:1px solid var(--rule)}
+details.job summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:10px 0}
+details.job summary::-webkit-details-marker{display:none}
+details.job summary .t{position:relative;padding-left:20px}
+details.job summary .t::before{content:"";position:absolute;left:3px;top:.6em;width:6px;height:6px;border-right:1.6px solid var(--mute);border-bottom:1.6px solid var(--mute);transform:rotate(-45deg);transition:transform .15s}
+details.job[open] summary .t::before{transform:rotate(45deg);top:.5em}
+details.job ul{margin:0 0 12px;padding:0 0 0 38px;color:var(--ink);font-size:15px}
+details.job li{margin:0 0 4px}
+details.job:last-child{border-bottom:0}
+.top-cv{margin-top:10px}
+.top-cv a{font-size:14px;font-weight:500}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
 .btn{display:inline-block;padding:10px 18px;border-radius:8px;border:1px solid var(--navy);color:var(--navy);text-decoration:none;font-weight:500;font-size:15px}
 .btn.fill{background:var(--navy);color:var(--bg)}
@@ -49,6 +60,7 @@ footer{margin-top:48px;color:var(--mute);font-size:13px}
   <div>
     <h1>Kristóf Patyi</h1>
     <p class="tag">Business development and project management · Budapest, Hungary</p>
+    <p class="top-cv"><a class="btn" href="Kristof_Patyi_CV.pdf">Download CV (PDF)</a></p>
   </div>
 </header>
 
@@ -74,10 +86,14 @@ footer{margin-top:48px;color:var(--mute);font-size:13px}
 
 <h2>Experience</h2>
 <div>
-  <div class="job"><div><b>Head of Business Development</b><span class="where">GHIBLI Group</span></div><div class="date">2023 – 2025</div></div>
-  <div class="job"><div><b>Senior Project Manager</b><span class="where">MÁV-REC</span></div><div class="date">2020 – 2023</div></div>
-  <div class="job"><div><b>Project Manager</b><span class="where">BYD Smart Device Hungary</span></div><div class="date">2019 – 2020</div></div>
-  <div class="job"><div><b>Project Manager</b><span class="where">CECZ Central-European Co.</span></div><div class="date">2014 – 2015</div></div>
+  <details class="job"><summary><div class="t"><b>Head of Business Development</b><span class="where">GHIBLI Group</span></div><div class="date">2023 – 2025</div></summary>
+    <ul><li>Established and led a dedicated international client function, managing a team of four.</li><li>Reported directly to the CEO, preparing management reports and decision-support materials.</li><li>Coordinated projects from requirements assessment through commercial negotiations and implementation.</li></ul></details>
+  <details class="job"><summary><div class="t"><b>Senior Project Manager</b><span class="where">MÁV-REC</span></div><div class="date">2020 – 2023</div></summary>
+    <ul><li>Coordinated a government-supported international railway infrastructure development project.</li><li>Prepared briefing materials and decision-support documents for senior management and government institutions.</li><li>Contributed to the feasibility study through market research, data collection and investment-related analysis.</li></ul></details>
+  <details class="job"><summary><div class="t"><b>Project Manager</b><span class="where">BYD Smart Device Hungary</span></div><div class="date">2019 – 2020</div></summary>
+    <ul><li>Worked directly with the General Manager during the establishment of a new manufacturing facility in Hungary.</li><li>Coordinated administrative, IT and EHS functions and supported communication between international leadership and local teams.</li></ul></details>
+  <details class="job"><summary><div class="t"><b>Project Manager</b><span class="where">CECZ Central-European Co.</span></div><div class="date">2014 – 2015</div></summary>
+    <ul><li>Coordinated four editions of an international trade exhibition, facilitating business relationships between Asian and European companies.</li></ul></details>
 </div>
 
 <h2>Education</h2>
